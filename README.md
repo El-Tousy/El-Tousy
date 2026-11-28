@@ -52,7 +52,7 @@ Ich programmiere gern Anwendungen und arbeite mit Daten, zum Beispiel mit SQL, D
 
 **Frameworks und Technologien:** Flask · Firebase · MySQL · MariaDB · OpenAI-API · Meta WhatsApp Cloud API
 
-**Werkzeuge:** Git · GitHub · Docker · Docker · Android Studio · VS Code · XAMPP · phpMyAdmin
+**Werkzeuge:** Git · GitHub · Docker · Android Studio · VS Code · XAMPP · phpMyAdmin
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
