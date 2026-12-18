@@ -12,7 +12,7 @@ Ich suche eine **Ausbildung als Fachinformatikerin** ab 2027.
 [![GitLab](https://img.shields.io/badge/GitLab--FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/)
 
 Marokko 🇲🇦 · Bereit für einen Umzug nach Deutschland
-  
+      
 </div>
          
 ---   
